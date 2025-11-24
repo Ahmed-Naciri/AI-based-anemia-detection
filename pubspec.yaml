@@ -1,0 +1,39 @@
+name: annemiaapp
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  camera: ^0.10.5+2
+  image: ^3.3.0
+  permission_handler: ^11.3.0
+  path_provider: ^2.1.1
+  cupertino_icons: ^1.0.8
+  #2
+  image_picker: ^0.8.9
+  flutter_tflite: ^1.0.1
+  url_launcher: ^6.3.0
+  package_info_plus: ^8.0.2
+  share_plus: ^10.0.2
+
+  # Firebase
+  firebase_core: ^3.13.0
+  firebase_auth: ^5.5.2
+  cloud_firestore: ^5.6.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/

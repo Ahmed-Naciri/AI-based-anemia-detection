@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576510307082",
+    "project_id": "appanemia-cdf26",
+    "storage_bucket": "appanemia-cdf26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576510307082:android:99888ece368e30cf7e68f3",
+        "android_client_info": {
+          "package_name": "com.example.annemiaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC80P-MMPLVFqWa63B-BlzX7XoYadLh9HY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
