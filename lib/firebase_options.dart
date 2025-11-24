@@ -59,7 +59,7 @@ class DefaultFirebaseOptions {
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAqavMOxAQOM2jgaNfQ_knddwpnvvpxNK8',
+    apiKey: 'fsdgfgsdggdfgfg',
     appId: '1:576510307082:ios:41eae905593a759d7e68f3',
     messagingSenderId: '576510307082',
     projectId: 'appanemia-cdf26',
